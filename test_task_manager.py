@@ -1,4 +1,3 @@
-# test_task_manager.py
 import os
 import pytest
 from db_functions import (
@@ -96,3 +95,4 @@ def test_odstranit_ukol_pozitivni(conn_session):
 def test_odstranit_ukol_negativni(conn_session):
     result = odstranit_ukol_db(conn_session, 999999)
     assert result is False
+
